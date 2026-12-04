@@ -4,6 +4,11 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.3.0 — 2026-12-04
+
+- Requires laravel-rust 0.2 (`laravel-rust = "0.2"`). The crate declares no migrations of its own (the tests now declare theirs with `migrations!` at module level), so nothing else changes for it; see the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.2.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #1.
+- The `pdf` feature requires laravel-pdf 0.3, its laravel-rust 0.2 release.
+
 ## 0.2.1 — 2026-12-02
 
 - HTML writer: links with a scheme other than `http`, `https`, `file`, `ftp`, `mailto` or `s3` (such as `javascript:`) are written as text, font names are escaped as CSS, colors that aren't hex are left out, and style attributes are escaped, as PhpSpreadsheet's HTML writer does.
