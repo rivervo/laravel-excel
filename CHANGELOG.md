@@ -4,6 +4,12 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.4.0 — 2026-12-09
+
+- Requires laravel-rust 0.3 (`laravel-rust = "0.3"`; unified database API without sqlx, CSRF mismatches answered with 403). The library uses none of the changed APIs; the tests' migrations take `laravel::db::Transaction`. See the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.3.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #2.
+- The `pdf` feature requires laravel-pdf 0.4, its laravel-rust 0.3 release.
+- Dependencies: base64 0.23 (#3).
+
 ## 0.3.0 — 2026-12-04
 
 - Requires laravel-rust 0.2 (`laravel-rust = "0.2"`). The crate declares no migrations of its own (the tests now declare theirs with `migrations!` at module level), so nothing else changes for it; see the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.2.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #1.
