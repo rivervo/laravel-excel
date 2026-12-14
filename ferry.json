@@ -1,0 +1,16 @@
+{
+  "ports": "maatwebsite/excel",
+  "parity": "partial",
+  "missing": [
+    "Formula calculation (WithPreCalculateFormulas, calculated results on import)",
+    "Writing legacy XLS (BIFF) files",
+    "PersistRelations (saving related models on import)",
+    "Disk options when storing exports",
+    "Macros",
+    "assertQueuedWithChain in Excel::fake",
+    "Styles other than bold, italic, colors and column widths in ODS exports",
+    "Reading styles, number formats and images from XLS and ODS files",
+    "lastModifiedBy document property",
+    "withValidator() for imports"
+  ]
+}
