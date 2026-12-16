@@ -4,6 +4,8 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+- Supports laravel-rust 0.4: the requirement is now `>=0.3, <1`, and the `laravel-pdf` requirement is `>=0.4, <1`. Applications on laravel-rust 0.3 keep working.
+
 ## 0.4.0 — 2026-12-09
 
 - Requires laravel-rust 0.3 (`laravel-rust = "0.3"`; unified database API without sqlx, CSRF mismatches answered with 403). The library uses none of the changed APIs; the tests' migrations take `laravel::db::Transaction`. See the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.3.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #2.
