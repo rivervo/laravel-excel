@@ -4,7 +4,10 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
-- Supports laravel-rust 0.4: the requirement is now `>=0.3, <1`, and the `laravel-pdf` requirement is `>=0.4, <1`. Applications on laravel-rust 0.3 keep working.
+## 0.5.0 — 2026-12-17
+
+- Requires laravel-rust 0.4 (`laravel-rust = "0.4"`) and, with the `pdf` feature, laravel-pdf 0.5 (`laravel-pdf = "0.5"`, the release for laravel-rust 0.4). No code changes: the crate uses none of the APIs 0.4 changed; see the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.4.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #7.
+- Dependencies: calamine 0.40 (#5); indexmap 2.15 in the lockfile (#6).
 
 ## 0.4.0 — 2026-12-09
 
