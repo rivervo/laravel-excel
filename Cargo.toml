@@ -27,7 +27,7 @@ scout = ["laravel-rust/search"]
 
 [dependencies]
 laravel-rust = { version = ">=0.3, <1", default-features = false, features = ["database"] }
-calamine = "0.39"
+calamine = "0.40"
 csv = "1.4"
 encoding_rs = "0.8"
 futures-util = "0.3"
