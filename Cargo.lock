@@ -2228,15 +2228,15 @@ dependencies = [
 
 [[package]]
 name = "laravel-pdf"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb4a2b46ddd6230b4c9ca53fd8ad4dc6cba4e687e2cbc916b44107a894ca893a"
+checksum = "9506c512c9fe651fb1daefb140b51de29a72ba3050c843524af86ecdbdc090b2"
 dependencies = [
  "base64 0.23.1",
  "deunicode",
  "hex",
  "laravel-rust",
- "lopdf",
+ "lopdf 0.48.0",
  "printpdf",
  "serde",
  "serde_json",
@@ -2933,6 +2933,32 @@ dependencies = [
 ]
 
 [[package]]
+name = "lopdf"
+version = "0.48.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e32d92ba4102ffe82657c3a174078dac23c6ba3190357ff0dd4e8c10585a3328"
+dependencies = [
+ "aes",
+ "bitflags",
+ "brotli-decompressor",
+ "cbc",
+ "ecb",
+ "encoding_rs",
+ "flate2",
+ "getrandom 0.4.4",
+ "indexmap",
+ "itoa",
+ "log",
+ "md-5",
+ "nom 8.0.0",
+ "rangemap",
+ "sha2 0.11.3",
+ "stringprep",
+ "thiserror",
+ "weezl 0.2.1",
+]
+
+[[package]]
 name = "lru"
 version = "0.18.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3564,7 +3590,7 @@ dependencies = [
  "getrandom 0.4.4",
  "glyph-names",
  "image",
- "lopdf",
+ "lopdf 0.47.0",
  "rust-fontconfig",
  "serde",
  "serde_derive",
