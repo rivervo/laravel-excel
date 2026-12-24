@@ -244,7 +244,8 @@ pub enum Queued {
     Chain(ChainDispatched),
     /// A job batch, for `ShouldBatch`: `PendingBatch`.
     Batch(BatchId),
-    /// Separate jobs, for `ShouldQueueWithoutChain`.
+    /// Separate jobs, for `ShouldQueueWithoutChain`; `Jobs(0)` when a chain wasn't dispatched because
+    /// its unique first job is already queued.
     Jobs(usize),
     /// Nothing was dispatched, because `Excel` is faked.
     Faked,

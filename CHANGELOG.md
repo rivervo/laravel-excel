@@ -4,6 +4,11 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.6.0 — 2026-12-24
+
+- Requires laravel-rust 0.5 (`laravel-rust = "0.5"`) and, with the `pdf` feature, laravel-pdf 0.6 (`laravel-pdf = "0.6"`, the release for laravel-rust 0.5). A queued chain that laravel-rust 0.5 reports as not dispatched (its unique first job already queued) gives `Queued::Jobs(0)`; Excel's own jobs aren't unique, so exports and imports still give `Queued::Chain`. See the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.5.0/docs/upgrade.md) for the application side.
+- Dependencies: zip 9.10 (#9), rust_xlsxwriter 0.106 (#8).
+
 ## 0.5.0 — 2026-12-17
 
 - Requires laravel-rust 0.4 (`laravel-rust = "0.4"`) and, with the `pdf` feature, laravel-pdf 0.5 (`laravel-pdf = "0.5"`, the release for laravel-rust 0.4). No code changes: the crate uses none of the APIs 0.4 changed; see the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.4.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #7.

@@ -355,7 +355,12 @@ async fn dispatch_chain<J: laravel::queue::Job>(
     if let Some(queue_name) = queue_name {
         chain = chain.on_queue(queue_name);
     }
-    Ok(Queued::Chain(chain.await?))
+    // `None` when a unique first job is already queued: the chain wasn't dispatched. Excel's own
+    // jobs aren't unique, so this stays `Some`.
+    Ok(match chain.await? {
+        Some(dispatched) => Queued::Chain(dispatched),
+        None => Queued::Jobs(0),
+    })
 }
 
 // ---------------------------------------------------------------------------------------------
