@@ -1,6 +1,6 @@
 [package]
 name = "laravel-excel"
-version = "0.6.0"
+version = "0.7.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -26,27 +26,27 @@ pdf = ["dep:laravel-pdf"]
 scout = ["laravel-rust/search"]
 
 [dependencies]
-laravel-rust = { version = "0.5", default-features = false, features = ["database"] }
-calamine = "0.40"
+laravel-rust = { version = "0.7", default-features = false, features = ["database"] }
+calamine = "0.41"
 csv = "1.4"
 encoding_rs = "0.8"
 futures-util = "0.3"
 indexmap = { version = "2", features = ["serde"] }
 inventory = "0.3"
-rust_xlsxwriter = "0.106"
+rust_xlsxwriter = "0.107"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 regex = "1"
 spreadsheet-ods = { version = "1.0", default-features = false, features = ["locale_en_US"] }
 thiserror = "2"
-quick-xml = "0.42"
+quick-xml = "0.43"
 flate2 = "1"
 base64 = "0.23"
-laravel-pdf = { version = "0.6", optional = true }
+laravel-pdf = { version = "0.7", optional = true }
 zip = { version = "9", default-features = false, features = ["deflate"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.5", default-features = false, features = ["database", "database-sqlite", "minijinja"] }
+laravel-rust = { version = "0.7", default-features = false, features = ["database", "database-sqlite", "minijinja"] }
 
 [package.metadata.docs.rs]
 features = ["sqlite"]

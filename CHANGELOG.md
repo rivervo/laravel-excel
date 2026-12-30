@@ -4,6 +4,11 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.7.0 — 2026-12-30
+
+- Requires laravel-rust 0.7 (`laravel-rust = "0.7"`) and, with the `pdf` feature, laravel-pdf 0.7 (`laravel-pdf = "0.7"`, the release for laravel-rust 0.7). No code changes. On MySQL and MariaDB, laravel-rust 0.6 makes an upsert fail with a unique violation when a row conflicts on a unique index other than the `unique_by()` columns, instead of updating that other row, so a `WithUpserts` import whose rows hit another unique index now fails there. Applications on laravel-rust 0.5 keep using 0.6.x. Applications follow the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.7.0/docs/upgrade.md) (sections 0.6.0 and 0.7.0).
+- Dependencies: calamine 0.41 (#11), rust_xlsxwriter 0.107 (#14), quick-xml 0.43 (#10), inventory 0.3.29 (#13).
+
 ## 0.6.0 — 2026-12-24
 
 - Requires laravel-rust 0.5 (`laravel-rust = "0.5"`) and, with the `pdf` feature, laravel-pdf 0.6 (`laravel-pdf = "0.6"`, the release for laravel-rust 0.5). A queued chain that laravel-rust 0.5 reports as not dispatched (its unique first job already queued) gives `Queued::Jobs(0)`; Excel's own jobs aren't unique, so exports and imports still give `Queued::Chain`. See the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.5.0/docs/upgrade.md) for the application side.

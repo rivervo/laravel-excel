@@ -199,7 +199,7 @@ excel.match_by_regex();
 - Formulas are never calculated. With `WithCalculatedFormulas`, you get the result stored in the file (CSV formulas stay as text). `WithPreCalculateFormulas` and `pre_calculate_formulas = true` return an error.
 - `WithUpserts` without `WithUpsertColumns` updates every model column except the key, `created_at` and `unique_by`. PHP updates only the columns the row sets, which this port can't see.
 - `WithMappedCells` gives `ToArray`/`ToCollection` a list with the one mapped row.
-- `ToModel` uses `laravel::model::__insert`, `__upsert` and `IntoRow::__into_row`, which are hidden but public APIs of `laravel-rust` 0.1.4.
+- `ToModel` uses `laravel::model::__insert`, `__upsert` and `IntoRow::__into_row`, which are hidden but public APIs of `laravel-rust` (present since 0.1.4, still in 0.7).
 - Value binders: the default binder and the string binder are available. `ExcelConfig.value_binder` is an enum, not a class name.
 - ShouldAutoSize estimates column widths from the text length, as PhpSpreadsheet's approximate mode does.
 - The ODS writer keeps values, formulas (converted to OpenFormula), bold/italic/colors and column widths. Other styles are XLSX only.
